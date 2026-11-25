@@ -1,0 +1,201 @@
+/* header application */
+.header {
+    background-color: rgba(0, 0, 22, 0.301);
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 140px;
+}
+
+.headerContentInf {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.headerContentInf > .iconHeader {
+    width: 40px;
+}
+
+nav.headerNavBar {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+nav.headerNavBar a {
+    color: rgba(240, 248, 255, 0.418);
+    font-weight: bolder;
+}
+
+/* Body / cotent application */
+main.body {
+    padding: 0 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+section.contentInfo,
+section.contentAboutMe,
+section.contentProjects {
+    min-width: 100%;
+    margin-top: 150px;
+
+}
+
+section.contentInfo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 400px;
+    
+}
+
+section.contentAboutMe {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    height: 500px;
+}
+
+section.contentProjects {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 550px;
+    padding: 20px; 
+}
+
+section.contentContact {
+    height: 100px;
+    padding-bottom: 500px;
+}
+
+/*Card Myself*/
+section.contentInfo > div.cardMyself {
+    width: 400px;
+    max-height: 100%;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.438);
+    border-radius: 20px;
+}
+
+div.cardMyself > article {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+article > div.keyWords {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px
+}
+
+article > div.keyWords > span {
+    height: 30px;
+    width: 100px;
+    font-weight: 600;
+    font-size: medium;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.082);
+    border-radius: 10px;
+}
+
+div.cardMyself > article > p {
+    text-align: justify;
+
+}
+
+/*Card Photo*/
+section.contentInfo > div.cardPhoto {
+
+}
+
+div.cardPhoto > img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50px;
+}
+
+/*Card aboutMe*/
+section.contentAboutMe > div.cardAboutMe {
+    padding: 20px;
+    width: 800px;
+    height: 300px;
+    background-color: rgba(0, 0, 0, 0.438);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div.cardAboutMe > article {
+    padding: 30px 0;
+    text-align: justify;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;    
+}
+
+div.cardAboutMe > article > p {
+    font-size: large;
+    font-weight: 400;
+}
+
+/*Box Projects*/
+div.boxProjects {
+    max-width: 100%;
+    max-height: 100%;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.438);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: scroll;
+}
+
+article.cardProjects {
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+    height: 200px;
+    background-color: rgba(255, 255, 255, 0.082);
+    border-radius: 20px;
+}
+
+article.cardProjects > div.desc {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    word-break: break-all;
+    text-align: justify;
+    max-width: 100%;
+    width: 100%;
+}
+
+article.cardProjects > div.desc > div {
+
+}
+
+article.box-contacts {
+    background-color: rgba(0, 0, 0, 0.438);
+    height: 100px;
+    display: flex;
+    justify-content: space-evenly;
+}
+article.box-contacts > div {
+    background-color:#000;
+}

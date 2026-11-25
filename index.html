@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portifolio</title>
+
+    <Link href="./global.css" rel="stylesheet"></Link>
+    <Link href="./index.css" rel="stylesheet"></Link>
+</head>
+<body>
+      <!-- Application header -->
+      <header class="header">
+        <div class="headerContentInf">
+
+          <img 
+            class="iconHeader"
+            src="/src/assets/iconHeader.png"
+          />  
+        
+          <h4>Richard Lucas</h4>
+        </div>
+
+        <nav class="headerNavBar">
+          <a href="#">Sobre</a>
+          <a href="#">Projetos</a>
+          <a href="#">Contato</a>
+        </nav>
+      </header>
+
+      <!-- Application content -->
+      <main class="body">
+
+        <section class="contentInfo">
+          <div class="cardMyself">
+            <article>
+              <h1>Richard Lucas Ferreira Lombas</h1>
+              <div class="keyWords">
+                <span>Full Stack</span> 
+                <span>Java</span> 
+                <span>Spring</span>
+                <span>Next.Js</span> 
+                <span>JavaScript</span> 
+                <span>TypeScript</span>
+                <span>HTML | CSS</span>
+              </div>
+              
+              <p>Desenvolvedor de sistemas apaixonado por transformar desafios reais em soluções práticas. Meu foco é entender a fundo a necessidade de cada cliente para criar softwares eficientes, intuitivos e que realmente facilitam o dia a dia das pessoas e dos negócios.</p>
+            </article>
+          </div>
+
+          <div class="cardPhoto">
+            <img src="/src/assets/user.jfif"/>
+          </div>
+        </section>
+        
+        <section class="contentAboutMe">
+          <h1>Um Pouco Sobre Mim</h1>
+
+          <div class="cardAboutMe">
+            <article>
+              <p>Olá! Meu nome é Richard Lucas Ferreira Lombas e sou Desenvolvedor de Sistemas Full Stack. Minha missão é construir softwares que unem código limpo, performance e uma excelente experiência para o usuário. </p>
+              <p>No dia a dia, desenvolvo sistemas completos utilizando Java e o ecossistema Spring para criar APIs seguras e escaláveis, enquanto dou vida às interfaces com Next.js, TypeScript, JavaScript, HTML e CSS. Acredito que a melhor tecnologia é aquela que resolve problemas reais de forma simples, por isso busco sempre alinhar cada linha de código aos objetivos do cliente e às necessidades de quem vai usar o sistema.</p>
+            </article>
+          </div>
+        </section>
+  
+        <section class="contentProjects">
+          <h1>Projetos Pessoais</h1>
+          
+          <div className={boxProjects}>
+            <!-- {projects.map((project) => (
+
+              <article key={project.id} className={styles.cardProjects}>
+                <img src={project.image}/>
+                <div className={styles.desc}>
+                  <p>{project.description}</p>
+                  <div>
+                    <span></span>
+                    <a href="#"> Here is the link of the project</a>
+                  </div>
+                </div>
+              </article>
+           
+           ))} -->
+          </div>
+          
+        </section>
+        
+        <section class="contentContact">
+          <h1>Contato</h1>
+          <article class="box-contacts">
+            <div>
+              <span>Email</span> 
+              <span>richard.learning.2025@gmail.com</span>
+            </div>
+            <div>
+              <span>Celular</span> 
+              <span>(14) 99999 9999</span>
+            </div>
+          </article>
+        </section>
+
+      </main>
+</body>
+</html>
