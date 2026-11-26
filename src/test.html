@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    ola
+    <div id="content-card"></div>
+
+    <script type="module">
+         import{createCard} from "./scripts/components/cards/project/card.js";
+
+         const container = document.getElementById('content-card');
+
+         container.innerHTML = createCard();
+    </script>
+</body>
+</html>

@@ -68,21 +68,8 @@
         <section class="contentProjects">
           <h1>Projetos Pessoais</h1>
           
-          <div className={boxProjects}>
-            <!-- {projects.map((project) => (
+          <div id="boxProjects" class="boxProjects">
 
-              <article key={project.id} className={styles.cardProjects}>
-                <img src={project.image}/>
-                <div className={styles.desc}>
-                  <p>{project.description}</p>
-                  <div>
-                    <span></span>
-                    <a href="#"> Here is the link of the project</a>
-                  </div>
-                </div>
-              </article>
-           
-           ))} -->
           </div>
           
         </section>
@@ -91,16 +78,34 @@
           <h1>Contato</h1>
           <article class="box-contacts">
             <div>
-              <span>Email</span> 
+              <img src="/src/assets/icons/gmail.png" alt="Email adress Image">
+              <!-- <span>Email</span>  -->
               <span>richard.learning.2025@gmail.com</span>
             </div>
             <div>
-              <span>Celular</span> 
+              <img src="/src/assets/icons/github.png" alt="Github Image">
+              <!-- <span>GitHub</span>  -->
+              <span>rizzin</span>
+            </div>
+            <div>
+              <img src="/src/assets/icons/whatsapp.png" alt="">
+              <!-- <span>Celular</span>  -->
               <span>(14) 99999 9999</span>
             </div>
           </article>
         </section>
-
       </main>
+
+      <footer>
+        <p>Todos os direitos reservados ©</p>
+      </footer>
+
+      <script type="module">
+        import {createCard} from '/src/scripts/components/cards/project/card.js'
+
+        const contentCard = document.getElementById('boxProjects');
+
+        contentCard.innerHTML = createCard();
+      </script>
 </body>
 </html>

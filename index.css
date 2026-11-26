@@ -41,7 +41,8 @@ main.body {
 
 section.contentInfo,
 section.contentAboutMe,
-section.contentProjects {
+section.contentProjects,
+section.contentContact {
     min-width: 100%;
     margin-top: 150px;
 
@@ -83,7 +84,6 @@ section.contentInfo > div.cardMyself {
     max-height: 100%;
     padding: 20px;
     background-color: rgba(0, 0, 0, 0.438);
-    border-radius: 20px;
 }
 
 div.cardMyself > article {
@@ -192,10 +192,30 @@ article.cardProjects > div.desc > div {
 
 article.box-contacts {
     background-color: rgba(0, 0, 0, 0.438);
-    height: 100px;
+    height: 300px;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
+    align-items: center;
 }
 article.box-contacts > div {
-    background-color:#000;
+    background-color: rgba(0, 0, 0, 0.377);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+article.box-contacts > div > span {
+    font-weight: bold;
+}
+
+footer {
+    background-color: black;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
