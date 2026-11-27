@@ -4,7 +4,7 @@ export const projects = [
         image: "/src/assets/projects/java-image-perf.png",
         description: "Programa teste(teste teste teste)",
         stacks: ["Java", "Spring Boot", "Kafica"],
-        link: "/#"
+        link: "#"
     },
 
     {
@@ -12,7 +12,7 @@ export const projects = [
         image: "/src/assets/projects/html-image-perf.jfif",
         description: "Programa teste(teste teste teste)",
         stacks: ["HTML", "CSS", "JavaScript", "TypeScript"],
-        link: "/#"
+        link: "#"
     },
 
     {
@@ -20,6 +20,6 @@ export const projects = [
         image: "/src/assets/projects/c-image-perf.jpg",
         description: "Programa teste(teste teste teste)",
         stacks: ["C++", "MySql"],
-        link: "/#"
+        link: "#"
     },
 ]
