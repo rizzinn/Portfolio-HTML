@@ -7,7 +7,7 @@ export function createCard() {
                 <div class="desc">
                   <p>${p.description}</p>
                   <div>
-                    <span></span>
+                    ${p.stacks.map(stack => `<span>${stack}</span>`).join('')}
                     <a href="${p.link}"> Here is the link of the project</a>
                   </div>
                 </div>
