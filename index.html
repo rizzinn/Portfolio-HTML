@@ -22,9 +22,9 @@
         </div>
 
         <nav class="headerNavBar">
-          <a href="#" id="about">Sobre</a>
-          <a href="#" id="projects">Projetos</a>
-          <a href="#" id="contact">Contato</a>
+          <a href="#section-aboutMe" id="aboutMe">Sobre</a>
+          <a href="#section-projects" id="projects">Projetos</a>
+          <a href="#section-contact" id="contact">Contato</a>
         </nav>
       </header>
 
@@ -54,7 +54,7 @@
           </div>
         </section>
         
-        <section class="contentAboutMe">
+        <section class="contentAboutMe" id="section-aboutMe" tabindex="-1">
           <h1>Um Pouco Sobre Mim</h1>
 
           <div class="cardAboutMe">
@@ -65,14 +65,14 @@
           </div>
         </section>
   
-        <section class="contentProjects">
+        <section class="contentProjects" id="section-projects" tabindex="-1">
           <h1>Projetos</h1>
           
           <div id="boxProjects" class="boxProjects"></div>
           
         </section>
         
-        <section class="contentContact">
+        <section class="contentContact" id="section-contact" tabindex="-1">
           <h1>Contato</h1>
           <article class="box-contacts">
             <div>
@@ -105,5 +105,7 @@
 
         contentCard.innerHTML = createCard();
       </script>
+
+      <script src="src/scripts/functions/targetSections.js"></script>
 </body>
 </html>
