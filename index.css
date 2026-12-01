@@ -29,6 +29,12 @@ nav.headerNavBar {
 nav.headerNavBar a {
     color: rgba(240, 248, 255, 0.418);
     font-weight: bolder;
+    transition-duration: 0.1s;
+}
+
+nav.headerNavBar a:hover {
+    text-decoration: underline;
+    transform: scale(1.1);
 }
 
 /* Body / cotent application */
@@ -80,7 +86,7 @@ section.contentContact {
 
 /*Card Myself*/
 section.contentInfo > div.cardMyself {
-    width: 400px;
+    width: 550px;
     max-height: 100%;
     padding: 20px;
     background-color: rgba(0, 0, 0, 0.438);
@@ -122,6 +128,7 @@ section.contentInfo > div.cardPhoto {
 }
 
 div.cardPhoto > img {
+    background-size: cover;
     width: 300px;
     height: 300px;
     border-radius: 50px;
@@ -131,28 +138,26 @@ div.cardPhoto > img {
 section.contentAboutMe > div.cardAboutMe {
     padding: 20px;
     width: 800px;
-    height: 300px;
+    height: 450px;
     background-color: rgba(0, 0, 0, 0.438);
-    border-radius: 20px;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
 }
 
 div.cardAboutMe > article {
     padding: 30px 0;
     text-align: justify;
-    height: 250px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: center;    
 }
 
-div.cardAboutMe > article > p {
+/* div.cardAboutMe > article > p {
     font-size: large;
     font-weight: 400;
-}
+} */
 
 /*Box Projects*/
 div.boxProjects {
@@ -202,6 +207,10 @@ article.cardProjects > div.desc > div > a {
     padding: 10px;
     background-color: rgba(107, 56, 202, 0.973);
     border-radius: 50px;
+}
+
+article.cardProjects > div.desc > div > a:hover{
+    background-color: rgba(15, 0, 43, 0.973);
 }
 
 article.cardProjects > div.desc > div > span {
