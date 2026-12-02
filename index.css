@@ -66,6 +66,13 @@ section.contentContact {
     margin-top: 80px;
 }
 
+section.contentInfo,
+section.contentAboutMe,
+section.contentProjects,
+section.contentContact:focus {
+    outline: none;
+}
+
 /* Seção Principal (Hero) */
 section.contentInfo {
     display: flex;
