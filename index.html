@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meu Portifolio</title>
 
-    <Link href="./global.css" rel="stylesheet"></Link>
-    <Link href="./index.css" rel="stylesheet"></Link>
+    <Link href="./global.css" rel="stylesheet">
+    <Link href="./index.css" rel="stylesheet">
 </head>
 <body>
       <!-- Application header -->
@@ -15,7 +15,7 @@
 
           <img 
             class="iconHeader"
-            src="/src/assets/iconHeader.png"
+            src="./src/assets/iconHeader.png"
           />  
         
           <h4>Richard Lucas</h4>
@@ -50,7 +50,7 @@
           </div>
 
           <div class="cardPhoto">
-            <img src="/src/assets/perf.jpeg"/>
+            <img src="./src/assets/perf.jpeg"/>
           </div>
         </section>
         
@@ -76,17 +76,17 @@
           <h1>Contato</h1>
           <article class="box-contacts">
             <div>
-              <img src="/src/assets/icons/gmail.png" alt="Email adress Image">
+              <img src="./src/assets/icons/gmail.png" alt="Email adress Image">
               <!-- <span>Email</span>  -->
               <span>richard.learning.2025@gmail.com</span>
             </div>
             <div>
-              <img src="/src/assets/icons/github.png" alt="Github Image">
+              <img src="./src/assets/icons/github.png" alt="Github Image">
               <!-- <span>GitHub</span>  -->
               <span>rizzin</span>
             </div>
             <div>
-              <img src="/src/assets/icons/whatsapp.png" alt="whatsapp Image">
+              <img src="./src/assets/icons/whatsapp.png" alt="whatsapp Image">
               <!-- <span>Celular</span>  -->
               <span>(14) 99999 9999</span>
             </div>
@@ -99,13 +99,13 @@
       </footer>
 
       <script type="module">
-        import {createCard} from '/src/scripts/components/cards/project/card.js'
+        import {createCard} from './src/scripts/components/cards/project/card.js'
 
         const contentCard = document.getElementById('boxProjects');
 
         contentCard.innerHTML = createCard();
       </script>
 
-      <script src="src/scripts/functions/targetSections.js"></script>
+      <script src="./src/scripts/functions/targetSections.js"></script>
 </body>
 </html>

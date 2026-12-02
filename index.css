@@ -1,19 +1,30 @@
-/* header application */
+/* Reset básico de segurança para responsividade */
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Header application */
 .header {
     background-color: rgba(0, 0, 22, 0.301);
-    height: 60px;
+    min-height: 60px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0 140px;
+    padding: 10px 8%;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .headerContentInf {
     display: flex;
     justify-content: center;
     align-items: center;
-    flex-direction: row;
-    gap: 20px;
+    gap: 15px;
 }
 
 .headerContentInf > .iconHeader {
@@ -22,230 +33,326 @@
 
 nav.headerNavBar {
     display: flex;
-    flex-direction: row;
-    gap: 50px;
+    gap: 30px;
 }
 
 nav.headerNavBar a {
-    color: rgba(240, 248, 255, 0.418);
+    color: rgba(240, 248, 255, 0.7);
     font-weight: bolder;
-    transition-duration: 0.1s;
+    text-decoration: none;
+    transition: 0.2s;
 }
 
 nav.headerNavBar a:hover {
     text-decoration: underline;
-    transform: scale(1.1);
+    transform: scale(1.05);
 }
 
-/* Body / cotent application */
+/* Body / content application */
 main.body {
-    padding: 0 140px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
     display: flex;
     flex-direction: column;
-    gap: 50px;
+    gap: 100px;
 }
 
 section.contentInfo,
 section.contentAboutMe,
 section.contentProjects,
 section.contentContact {
-    min-width: 100%;
-    margin-top: 150px;
-
+    width: 100%;
+    margin-top: 80px;
 }
 
+/* Seção Principal (Hero) */
 section.contentInfo {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 400px;
-    
+    gap: 40px;
+    min-height: 400px;
 }
 
-section.contentAboutMe {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    height: 500px;
-}
-
-section.contentProjects {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    height: 550px;
-    padding: 20px; 
-}
-
-section.contentContact {
-    height: 100px;
-    padding-bottom: 500px;
-}
-
-/*Card Myself*/
+/* Card Myself */
 section.contentInfo > div.cardMyself {
-    width: 550px;
-    max-height: 100%;
-    padding: 20px;
+    flex: 1;
+    max-width: 600px;
+    padding: 25px;
     background-color: rgba(0, 0, 0, 0.438);
+    border-radius: 15px;
 }
 
 div.cardMyself > article {
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 25px;
 }
 
 article > div.keyWords {
     display: flex;
-    justify-content: space-between;
     flex-wrap: wrap;
-    gap: 10px
+    gap: 10px;
 }
 
 article > div.keyWords > span {
-    height: 30px;
-    width: 100px;
+    padding: 6px 14px;
     font-weight: 600;
-    font-size: medium;
-    justify-content: center;
+    font-size: 0.9rem;
     display: flex;
     align-items: center;
+    justify-content: center;
     background-color: rgba(255, 255, 255, 0.082);
     border-radius: 10px;
 }
 
 div.cardMyself > article > p {
     text-align: justify;
-
+    line-height: 1.6;
 }
 
-/*Card Photo*/
-section.contentInfo > div.cardPhoto {
-
+/* Card Photo */
+div.cardPhoto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 div.cardPhoto > img {
-    background-size: cover;
+    object-fit: cover;
     width: 300px;
     height: 300px;
     border-radius: 50px;
 }
 
-/*Card aboutMe*/
+/* Seção Sobre Mim */
+section.contentAboutMe {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
 section.contentAboutMe > div.cardAboutMe {
-    padding: 20px;
-    width: 800px;
-    height: 450px;
+    padding: 30px;
+    width: 100%;
+    max-width: 850px;
+    min-height: 350px;
     background-color: rgba(0, 0, 0, 0.438);
+    border-radius: 15px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
 div.cardAboutMe > article {
-    padding: 30px 0;
     text-align: justify;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    align-items: center;    
+    gap: 20px;
+    line-height: 1.6;
 }
 
-/* div.cardAboutMe > article > p {
-    font-size: large;
-    font-weight: 400;
-} */
-
-/*Box Projects*/
-div.boxProjects {
-    max-width: 100%;
-    max-height: 100%;
-    padding: 10px;
-    background-color: rgba(0, 0, 0, 0.438);
+/* Seção Projetos */
+section.contentProjects {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    overflow-y: scroll;
+    gap: 20px;
+}
+
+div.boxProjects {
+    width: 100%;
+    max-height: 550px;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.438);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    overflow-y: auto;
 }
 
 article.cardProjects {
     display: flex;
-    padding: 10px;
-    gap: 10px;
-    height: 100%;
+    padding: 15px;
+    gap: 20px;
     background-color: rgba(255, 255, 255, 0.082);
     border-radius: 20px;
+    align-items: center;
 }
 
 article.cardProjects > img {
     width: 250px;
     height: 165px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
 }
 
 article.cardProjects > div.desc {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    word-break: break-all;
+    gap: 15px;
+    overflow-wrap: break-word;
     text-align: justify;
-    max-width: 100%;
     width: 100%;
 }
 
 article.cardProjects > div.desc > div {
-    position: relative;
     display: flex;
+    flex-wrap: wrap;
+    align-items: center;
     gap: 10px;
 }
 
-article.cardProjects > div.desc > div > a {
-    position: absolute;
-    right: 0;
-    padding: 10px;
-    background-color: rgba(107, 56, 202, 0.973);
-    border-radius: 50px;
-}
-
-article.cardProjects > div.desc > div > a:hover{
-    background-color: rgba(15, 0, 43, 0.973);
-}
-
 article.cardProjects > div.desc > div > span {
-    padding: 10px;
+    padding: 8px 12px;
     border-radius: 10px;
     background-color: rgb(57, 41, 87);
     font-weight: bolder;
+    font-size: 0.85rem;
+}
+
+article.cardProjects > div.desc > div > a {
+    margin-left: auto;
+    padding: 8px 18px;
+    background-color: rgba(107, 56, 202, 0.973);
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+article.cardProjects > div.desc > div > a:hover {
+    background-color: rgba(15, 0, 43, 0.973);
+}
+
+/* Seção Contato */
+section.contentContact {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 100px;
 }
 
 article.box-contacts {
     background-color: rgba(0, 0, 0, 0.438);
-    height: 300px;
+    border-radius: 15px;
+    padding: 40px 20px;
     display: flex;
     justify-content: space-around;
-    align-items: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
 }
+
 article.box-contacts > div {
     background-color: rgba(0, 0, 0, 0.377);
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
-    width: 280px;
-    padding: 20px;
+    justify-content: center;
+    gap: 15px;
+    flex: 1 1 250px;
+    max-width: 320px;
+    padding: 25px 15px;
     border-radius: 15px;
+    text-align: center;
+    word-break: break-word;
+}
+
+article.box-contacts > div > img {
+    width: 40px;
+    height: 40px;
 }
 
 article.box-contacts > div > span {
     font-weight: bold;
+    font-size: 0.95rem;
 }
 
+/* Footer */
 footer {
     background-color: black;
     height: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
+    padding: 0 10px;
+}
+
+/* =========================================
+   MEDIA QUERIES (Tablets e Celulares)
+   ========================================= */
+
+/* Tablets e telas médias (até 992px) */
+@media (max-width: 992px) {
+    section.contentInfo {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    section.contentInfo > div.cardMyself {
+        max-width: 100%;
+    }
+
+    article > div.keyWords {
+        justify-content: center;
+    }
+
+    div.cardPhoto > img {
+        width: 240px;
+        height: 240px;
+    }
+}
+
+/* Celulares (até 768px) */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 15px 5%;
+    }
+
+    nav.headerNavBar {
+        gap: 20px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    main.body {
+        gap: 60px;
+    }
+
+    section.contentInfo,
+    section.contentAboutMe,
+    section.contentProjects,
+    section.contentContact {
+        margin-top: 40px;
+    }
+
+    article.cardProjects {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    article.cardProjects > img {
+        width: 100%;
+        height: 180px;
+    }
+
+    article.cardProjects > div.desc > div > a {
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+        margin-top: 5px;
+    }
+
+    article.box-contacts > div {
+        max-width: 100%;
+    }
 }
