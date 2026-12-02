@@ -6,7 +6,7 @@
 
 html {
     color: #fff;
-    background-image: url(/src/assets/backGround.png);
+    background-image: url(./src/assets/backGround.png);
     background-size: cover;
     background-position: cover;
     background-attachment: fixed;
