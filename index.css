@@ -8,6 +8,46 @@ img {
     height: auto;
 }
 
+/*div preview welcome*/
+#preview-welcome {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000000ef;
+  color: white;
+  
+  /* Centraliza o texto */
+  display: grid;
+  place-items: center;
+  z-index: 9999;
+
+  /* Roda a animação: nome | duração total | curva | trava no final */
+    animation: fadeInAndOut 3.5s ease-in-out forwards;
+}
+
+@keyframes fadeInAndOut {
+   0% {
+    opacity: 0;
+    visibility: visible;
+  }
+  15% {
+    /* Entra rápido e suave (leva cerca de 0.5 segundo) */
+    opacity: 1; 
+  }
+  75% {
+    /* Mantém visível na tela para leitura */
+    opacity: 1; 
+  }
+  100% {
+    /* Desaparece suavemente no final */
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+
 /* Header application */
 .header {
     background-color: rgba(0, 0, 22, 0.301);
@@ -88,7 +128,6 @@ section.contentInfo > div.cardMyself {
     max-width: 600px;
     padding: 25px;
     background-color: rgba(0, 0, 0, 0.438);
-    border-radius: 15px;
 }
 
 div.cardMyself > article {
@@ -148,7 +187,6 @@ section.contentAboutMe > div.cardAboutMe {
     max-width: 850px;
     min-height: 350px;
     background-color: rgba(0, 0, 0, 0.438);
-    border-radius: 15px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -174,7 +212,6 @@ div.boxProjects {
     max-height: 550px;
     padding: 15px;
     background-color: rgba(0, 0, 0, 0.438);
-    border-radius: 15px;
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -248,7 +285,6 @@ section.contentContact {
 
 article.box-contacts {
     background-color: rgba(0, 0, 0, 0.438);
-    border-radius: 15px;
     padding: 40px 20px;
     display: flex;
     justify-content: space-around;
