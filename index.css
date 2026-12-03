@@ -117,8 +117,8 @@ section.contentContact:focus {
 
 /* Seção Principal (Hero) */
 section.contentInfo {
-    margin-top: 150px;
     display: flex;
+    margin-top: 150px;
     justify-content: space-between;
     align-items: center;
     gap: 40px;
@@ -158,7 +158,6 @@ article > div.keyWords > span {
 
 div.cardMyself > article > p {
     text-align: justify;
-    line-height: 1.6;
 }
 
 /* Card Photo */
@@ -200,7 +199,6 @@ div.cardAboutMe > article {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    line-height: 1.6;
 }
 
 /* Seção Projetos */
@@ -352,8 +350,7 @@ footer {
     }
 
     div.cardPhoto > img {
-        width: 240px;
-        height: 240px;
+        display: none;
     }
 }
 
@@ -374,11 +371,12 @@ footer {
         gap: 60px;
     }
 
+
     section.contentInfo,
     section.contentAboutMe,
     section.contentProjects,
     section.contentContact {
-        margin-top: 40px;
+        margin-top: 140px;
     }
 
     article.cardProjects {
