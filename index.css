@@ -51,7 +51,7 @@ img {
 /* Header application */
 .header {
     position: fixed;
-    background-color: rgba(0, 0, 22, 0.301);
+    background-color: #000;
     min-width: 100dvw;
     min-height: 60px;
     display: flex;
