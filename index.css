@@ -385,8 +385,7 @@ footer {
     }
 
     article.cardProjects > img {
-        width: 100%;
-        height: 180px;
+        display: none;
     }
 
     article.cardProjects > div.desc > div > a {
