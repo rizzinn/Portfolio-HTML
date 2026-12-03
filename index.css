@@ -50,7 +50,9 @@ img {
 
 /* Header application */
 .header {
+    position: fixed;
     background-color: rgba(0, 0, 22, 0.301);
+    min-width: 100dvw;
     min-height: 60px;
     display: flex;
     justify-content: space-between;
@@ -115,6 +117,7 @@ section.contentContact:focus {
 
 /* Seção Principal (Hero) */
 section.contentInfo {
+    margin-top: 150px;
     display: flex;
     justify-content: space-between;
     align-items: center;
